@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "quotes": [
+    {
+      "ticker": "BSP",
+      "currency": "USD",
+      "close": 41.3,
+      "date": "2026-12-24",
+      "source": "https://www.investing.com/equities/bending-spoons-s-p-a-historical-data"
+    },
+    {
+      "ticker": "CBRS",
+      "currency": "USD",
+      "close": 131.31,
+      "date": "2026-12-24",
+      "source": "https://stockanalysis.com/stocks/cbrs/history/"
+    },
+    {
+      "ticker": "CRM",
+      "currency": "USD",
+      "close": 156.67,
+      "date": "2026-12-24",
+      "source": "https://investor.salesforce.com/stock-info/"
+    }
+  ]
+}
