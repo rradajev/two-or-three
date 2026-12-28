@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "index": "SPX",
+  "currency": "USD",
+  "closes": [
+    {
+      "date": "2026-08-12",
+      "close": 7748.5,
+      "source": "https://fred.stlouisfed.org/data/SP500"
+    },
+    {
+      "date": "2026-08-26",
+      "close": 7675.7,
+      "source": "https://fred.stlouisfed.org/data/SP500"
+    },
+    {
+      "date": "2026-09-01",
+      "close": 7631.47,
+      "source": "https://fred.stlouisfed.org/data/SP500"
+    },
+    {
+      "date": "2026-09-14",
+      "close": 7619.98,
+      "source": "https://fred.stlouisfed.org/data/SP500"
+    },
+    {
+      "date": "2026-09-15",
+      "close": 7585.73,
+      "source": "https://fred.stlouisfed.org/data/SP500"
+    },
+    {
+      "date": "2026-12-24",
+      "close": 7430.93,
+      "source": "https://fred.stlouisfed.org/data/SP500"
+    },
+    {
+      "date": "2026-12-28",
+      "close": 7418.97,
+      "source": "https://apnews.com/article/1ddfc7c05f6a6ae4723282764044f2be"
+    }
+  ],
+  "entryDates": [
+    {
+      "loggedDate": "2026-09-12",
+      "closeDate": "2026-09-14"
+    },
+    {
+      "loggedDate": "2026-12-26",
+      "closeDate": "2026-12-28"
+    }
+  ]
+}
