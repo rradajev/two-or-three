@@ -4,23 +4,26 @@
     {
       "ticker": "BSP",
       "currency": "USD",
-      "close": 41.3,
-      "date": "2026-12-24",
-      "source": "https://www.investing.com/equities/bending-spoons-s-p-a-historical-data"
+      "close": 43.015,
+      "date": "2026-12-28",
+      "source": "https://www.investing.com/equities/bending-spoons-s-p-a-historical-data",
+      "provider": "ChatGPT market-data feed (regular-session close)"
     },
     {
       "ticker": "CBRS",
       "currency": "USD",
-      "close": 131.31,
-      "date": "2026-12-24",
-      "source": "https://stockanalysis.com/stocks/cbrs/history/"
+      "close": 124.55,
+      "date": "2026-12-28",
+      "source": "https://stockanalysis.com/stocks/cbrs/history/",
+      "provider": "ChatGPT market-data feed (regular-session close)"
     },
     {
       "ticker": "CRM",
       "currency": "USD",
-      "close": 156.67,
-      "date": "2026-12-24",
-      "source": "https://investor.salesforce.com/stock-info/"
+      "close": 156.03,
+      "date": "2026-12-28",
+      "source": "https://investor.salesforce.com/stock-info/",
+      "provider": "ChatGPT market-data feed (regular-session close)"
     }
   ]
 }
